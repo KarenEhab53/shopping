@@ -1,0 +1,145 @@
+.Contact {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  background-color: #f3f0ec;
+}
+
+.Contact img {
+  width: 50%;
+  object-fit: cover;
+  height: 100vh;
+  border-radius: 10px 0 0 10px;
+object-position: top center;
+}
+
+.Contact .BookContent {
+  flex: 1;
+  background-color: #FBF7F4;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-evenly;
+  padding: 2rem;
+}
+
+.Contact .BookContent .BookContainer {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.Contact .BookContent .BookContainer .BookHeader {
+  font-size: 2rem;
+  text-align: center;
+  color: #8B6441;
+  margin-bottom: 0.3rem;
+}
+
+.Contact .BookContent .BookContainer p {
+  text-align: center;
+  color: #8B6441;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.Contact .BookContent .BookContainer .datee {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}
+
+.Contact .BookContent .BookContainer .datee h1 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+.Contact .BookContent .BookContainer .datee .input {
+ padding: 0.75rem 2.5rem 0.75rem 1rem;
+   border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+  width: 92%;
+}
+
+.Contact .BookContent .BookContainer .datee .input:focus {
+  border-color: #D8C3A5;
+}
+
+.Contact .BookContent .BookContainer .loginbtn {
+  background-color: #D8C3A5;
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  display: block;
+  margin-top: 1rem;
+}
+
+.Contact .BookContent .BookContainer .loginbtn:hover {
+  background-color: #EBE0D0;
+}
+
+.Contact .BookContent .BookContainer .toggle-link {
+  margin-top: 1rem;
+  text-align: center;
+  color: #4A3F35;
+  font-size: 0.95rem;
+}
+
+.Contact .BookContent .BookContainer .toggle-link span {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.Contact .BookContent .BookContainer .password-toggle {
+  position: absolute;
+  right: 1rem;
+  top: 75%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+}
+/* ميديا كويري للموبايل والتابلت */
+@media (max-width: 1000px) {
+  .Contact {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Contact img {
+    width: 100%;
+    height: 450px;
+    border-radius: 0;
+    object-position: top center;
+  }
+
+  .Contact .BookContent {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+  }
+
+  .Contact .BookContent .BookContainer {
+    max-width: 100%;
+    }
+
+  .Contact .BookContent .BookContainer .datee .input {
+    width: 90%;
+  }
+
+  .Contact .BookContent .BookContainer .loginbtn {
+    width: 100%;
+  }
+}

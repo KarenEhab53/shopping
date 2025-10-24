@@ -1,0 +1,6 @@
+.shop{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 80px;
+}
